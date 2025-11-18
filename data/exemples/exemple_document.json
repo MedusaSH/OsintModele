@@ -1,0 +1,72 @@
+{
+  "doc_id": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+  "source": "lemonde.fr",
+  "url": "https://www.lemonde.fr/cybersecurite/article/2024/01/15/cyberattaque-majeure-en-france_12345678.html",
+  "timestamp_utc": "2024-01-15T14:30:00Z",
+  "titre": "Cyberattaque majeure visant des infrastructures critiques en France",
+  "texte": "Une cyberattaque d'envergure a ciblé plusieurs infrastructures critiques françaises ce lundi. Les autorités ont confirmé que les systèmes de plusieurs entreprises du secteur énergétique ont été compromis. Le ministre de la Cybersécurité, Jean Dupont, a annoncé l'ouverture d'une enquête approfondie. Les experts estiment que l'attaque proviendrait d'un groupe étatique. Les services concernés travaillent actuellement à la restauration des systèmes affectés.",
+  "langue": "fr",
+  "entites": [
+    {
+      "type": "PERSON",
+      "texte": "Jean Dupont",
+      "qid": null,
+      "confiance": 0.95,
+      "position_debut": 245,
+      "position_fin": 256
+    },
+    {
+      "type": "ORG",
+      "texte": "ministère de la Cybersécurité",
+      "qid": null,
+      "confiance": 0.90,
+      "position_debut": 230,
+      "position_fin": 260
+    },
+    {
+      "type": "GPE",
+      "texte": "France",
+      "qid": "Q142",
+      "confiance": 0.98,
+      "position_debut": 85,
+      "position_fin": 91
+    },
+    {
+      "type": "EVENT",
+      "texte": "cyberattaque",
+      "qid": null,
+      "confiance": 0.85,
+      "position_debut": 0,
+      "position_fin": 12
+    },
+    {
+      "type": "DATE",
+      "texte": "lundi",
+      "qid": null,
+      "confiance": 0.80,
+      "position_debut": 200,
+      "position_fin": 205
+    }
+  ],
+  "geo": {
+    "pays": "FR",
+    "region": null,
+    "ville": null,
+    "latitude": null,
+    "longitude": null,
+    "source": "extraction_texte"
+  },
+  "embedding_id": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+  "score_credibilite": 0.85,
+  "tags": ["cybersecurite", "securite", "attaque"],
+  "categorie": "cybersecurite",
+  "html_brut": null,
+  "metadonnees": {
+    "auteur": "Marie Martin",
+    "type_source": "web",
+    "status_code": 200,
+    "content_type": "text/html; charset=utf-8"
+  },
+  "hash_contenu": "a1b2c3d4e5f6789012345678901234567890abcdef1234567890abcdef123456"
+}
+

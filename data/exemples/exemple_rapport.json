@@ -1,0 +1,35 @@
+{
+  "rapport_id": "rapport_abc123def456",
+  "titre": "Rapport OSINT: Cyberattaques ciblant les infrastructures critiques",
+  "contenu": "Ce rapport synthétise les informations collectées sur les cyberattaques récentes visant les infrastructures critiques en France.\n\n## Résumé exécutif\n\nPlusieurs cyberattaques d'envergure ont été détectées au cours des dernières semaines, ciblant principalement le secteur énergétique français. Les autorités ont confirmé l'implication potentielle de groupes étatiques.\n\n## Détails des incidents\n\n### Incident du 15 janvier 2024\n[Source 1] https://www.lemonde.fr/cybersecurite/article/2024/01/15/cyberattaque-majeure-en-france_12345678.html\nUne cyberattaque majeure a ciblé plusieurs infrastructures critiques. Le ministre de la Cybersécurité, Jean Dupont, a annoncé l'ouverture d'une enquête. Score de crédibilité: 0.85\n\n### Analyse technique\nLes experts estiment que les attaques utilisent des techniques avancées de type APT (Advanced Persistent Threat), suggérant une origine étatique.\n\n## Niveau de confiance\nScore de confiance global: 0.82\n\n## Limitations\n- Certaines informations proviennent de sources non officielles\n- Les détails techniques exacts ne sont pas encore publics\n- L'enquête est en cours, les conclusions peuvent évoluer",
+  "sources": [
+    "https://www.lemonde.fr/cybersecurite/article/2024/01/15/cyberattaque-majeure-en-france_12345678.html",
+    "https://www.lefigaro.fr/actualite/cybersecurite-france-2024-01-15.html"
+  ],
+  "citations": [
+    {
+      "numero": 1,
+      "url": "https://www.lemonde.fr/cybersecurite/article/2024/01/15/cyberattaque-majeure-en-france_12345678.html",
+      "titre": "Cyberattaque majeure visant des infrastructures critiques en France",
+      "date": "2024-01-15T14:30:00Z",
+      "score_credibilite": 0.85
+    },
+    {
+      "numero": 2,
+      "url": "https://www.lefigaro.fr/actualite/cybersecurite-france-2024-01-15.html",
+      "titre": "Sécurité: la France sous la menace cyber",
+      "date": "2024-01-15T16:00:00Z",
+      "score_credibilite": 0.80
+    }
+  ],
+  "score_confiance_global": 0.82,
+  "date_generation": "2024-01-15T18:00:00Z",
+  "requete_origine": "cyberattaques infrastructures critiques France",
+  "metriques": {
+    "nombre_sources": 2,
+    "score_min": 0.80,
+    "score_max": 0.85,
+    "duree_generation_secondes": 3.5
+  }
+}
+

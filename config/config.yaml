@@ -1,0 +1,75 @@
+systeme:
+  nom: "OSINT IA"
+  version: "1.0.0"
+  environnement: "development"
+  
+pipeline:
+  delai_entre_requetes: 1.0
+  timeout_requete: 30
+  max_tentatives: 3
+  taille_batch_embeddings: 32
+  taille_batch_indexation: 100
+  
+sources:
+  rss:
+    actif: true
+    delai_verification: 3600
+    user_agent: "OSINT-IA-Bot/1.0 (Conforme RGPD)"
+  web:
+    actif: true
+    respect_robots_txt: true
+    profondeur_max: 2
+  reseaux_sociaux:
+    actif: false
+    api_keys_requises: true
+  
+extraction:
+  ner:
+    modele: "fr_core_news_md"
+    types_entites: ["PERSON", "ORG", "LOC", "GPE", "EVENT", "DATE"]
+  classification:
+    modele: "camembert-base"
+    categories: ["cybersecurite", "politique", "economie", "technologie", "societe"]
+  langue_detection: true
+  
+embeddings:
+  modele: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  dimension: 384
+  device: "cpu"
+  
+indexation:
+  type: "faiss"
+  metrique: "cosine"
+  index_path: "data/indexes/faiss_index.idx"
+  
+stockage:
+  type: "mongodb"
+  host: "localhost"
+  port: 27017
+  database: "osint_db"
+  collection_documents: "documents"
+  collection_entites: "entites"
+  
+rag:
+  backend: "claude"
+  modele_llm: ""
+  temperature: 0.3
+  max_tokens: 1500
+  top_k_retrieval: 5
+  score_min_credibilite: 0.5
+  modele_claude: "claude-3-haiku-20240307"
+  claude_api_key: ""
+  modele_ollama: "llama3.2"
+  ollama_url: "http://localhost:11434"
+  modele_huggingface: "mistralai/Mistral-7B-Instruct-v0.2"
+  modele_huggingface_api: "mistralai/Mistral-7B-Instruct-v0.2"
+  huggingface_api_key: ""
+  modele_openai: "gpt-4"
+  api_key: ""
+  
+securite:
+  chiffrement_donnees: true
+  rotation_logs: true
+  audit_trail: true
+  retention_donnees_jours: 365
+
