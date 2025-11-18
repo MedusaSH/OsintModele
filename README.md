@@ -73,7 +73,7 @@ Ingestion → Nettoyage → Extraction → Embeddings → Indexation → Synthè
 
 ```bash
 # Cloner le repository
-git clone https://github.com/votre-username/osint-ia.git
+git clone https://github.com/MedusaSH/osint-ia.git
 cd osint-ia
 
 # Installer les dépendances
@@ -288,5 +288,6 @@ Pour toute question ou suggestion, n'hésitez pas à ouvrir une issue sur GitHub
 ---
 
 **Note** : Ce projet est un side project. Les mises à jour se font par périodes selon mes disponibilités. Merci de votre compréhension ! 🙏
+
 
 
