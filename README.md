@@ -1,8 +1,5 @@
 # OSINT IA - Système Intelligent d'Intelligence Open Source
 
-[![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Side%20Project-yellow.svg)](https://github.com)
 
 > **Note importante** : Ce projet est un **side project** personnel. Les mises à jour ne sont pas constantes et se font par périodes selon mes disponibilités. Les contributions et issues sont les bienvenues, mais les réponses peuvent prendre du temps.
 
@@ -291,4 +288,5 @@ Pour toute question ou suggestion, n'hésitez pas à ouvrir une issue sur GitHub
 ---
 
 **Note** : Ce projet est un side project. Les mises à jour se font par périodes selon mes disponibilités. Merci de votre compréhension ! 🙏
+
 
